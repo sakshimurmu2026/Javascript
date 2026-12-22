@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>checkNumber</title>
+</head>
+<body>
+    <script>
+        function checkNumber(n) {
+            if(n>0) console.log("Positive");
+            else if (n<0) console.log("Negative");
+            else console.log("Zero");
+            console.log(n%2 === 0 ? "Even" : "Odd");
+        }
+        checkNumber(12);
+        checkNumber(13);
+        checkNumber(-2);
+        checkNumber(0);
+    </script>
+</body>
+</html>
