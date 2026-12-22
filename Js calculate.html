@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculate</title>
+</head>
+<body>
+    <script>
+        function calculate(a, b, op) {
+        if (op === "+") console.log(a + b);
+         else if (op === "-") console.log(a - b);
+          else if (op === "*") console.log(a * b);
+           else if (op === "+") {
+            if (b === 0) console.log("Error: Cannot divide by zero");
+            else console.log(a / b);
+           } 
+           else console.log("Invalid operator");
+        }
+        calculate(10, 5, "+");
+        calculate(10, 5, "-");
+        calculate(10, 5, "*");
+        calculate(10, 0, "/");
+    </script>
+</body>
+</html>
